@@ -33,6 +33,22 @@
           "opcode": 939
         },
         {
+          "name": "AirshipExplorationResult",
+          "opcode": 825
+        },
+        {
+          "name": "AirshipStatus",
+          "opcode": 783
+        },
+        {
+          "name": "AirshipStatusList",
+          "opcode": 651
+        },
+        {
+          "name": "AirshipTimers",
+          "opcode": 645
+        },
+        {
           "name": "AoeEffect16",
           "opcode": 700
         },
@@ -49,12 +65,88 @@
           "opcode": 872
         },
         {
+          "name": "BalloonTalk2",
+          "opcode": 153
+        },
+        {
+          "name": "BalloonTalk4",
+          "opcode": 793
+        },
+        {
+          "name": "BalloonTalk8",
+          "opcode": 377
+        },
+        {
+          "name": "BattleTalk2",
+          "opcode": 847
+        },
+        {
+          "name": "BattleTalk4",
+          "opcode": 286
+        },
+        {
+          "name": "BattleTalk8",
+          "opcode": 916
+        },
+        {
+          "name": "BlackList",
+          "opcode": 603
+        },
+        {
           "name": "BossSpawn",
           "opcode": 415
         },
         {
+          "name": "CEDirector",
+          "opcode": 772
+        },
+        {
+          "name": "CFCancel",
+          "opcode": 709
+        },
+        {
+          "name": "CFDutyInfo",
+          "opcode": 139
+        },
+        {
+          "name": "CFNotify",
+          "opcode": 494
+        },
+        {
+          "name": "CFPreferredRole",
+          "opcode": 879
+        },
+        {
+          "name": "CFRegistered",
+          "opcode": 392
+        },
+        {
+          "name": "ContainerInfo",
+          "opcode": 245
+        },
+        {
+          "name": "Countdown",
+          "opcode": 612
+        },
+        {
+          "name": "CountdownCancel",
+          "opcode": 981
+        },
+        {
+          "name": "CraftingLog",
+          "opcode": 391
+        },
+        {
+          "name": "CurrencyCrystalInfo",
+          "opcode": 380
+        },
+        {
           "name": "DespawnCharacter",
           "opcode": 805
+        },
+        {
+          "name": "DesynthResult",
+          "opcode": 379
         },
         {
           "name": "Effect",
@@ -65,8 +157,56 @@
           "opcode": 605
         },
         {
+          "name": "EffectResult16",
+          "opcode": 524
+        },
+        {
+          "name": "EffectResult4",
+          "opcode": 943
+        },
+        {
+          "name": "EffectResult8",
+          "opcode": 309
+        },
+        {
           "name": "EffectResultBasic",
           "opcode": 294
+        },
+        {
+          "name": "EffectResultBasic16",
+          "opcode": 340
+        },
+        {
+          "name": "EffectResultBasic32",
+          "opcode": 448
+        },
+        {
+          "name": "EffectResultBasic4",
+          "opcode": 669
+        },
+        {
+          "name": "EffectResultBasic64",
+          "opcode": 453
+        },
+        {
+          "name": "EffectResultBasic8",
+          "opcode": 551
+        },
+        {
+          "name": "EnvironmentControl",
+          "opcode": 334
+        },
+        {
+          "name": "EnvironmentControl12",
+          "opcode": 780
+        },
+        {
+          "name": "EnvironmentControl4",
+          "opcode": 187
+        },
+        {
+          "name": "EnvironmentControl8",
+          "opcode": 955
         },
         {
           "name": "EventFinish",
@@ -77,8 +217,28 @@
           "opcode": 348
         },
         {
+          "name": "EventPlay128",
+          "opcode": 302
+        },
+        {
           "name": "EventPlay16",
           "opcode": 570
+        },
+        {
+          "name": "EventPlay255",
+          "opcode": 436
+        },
+        {
+          "name": "EventPlay32",
+          "opcode": 774
+        },
+        {
+          "name": "EventPlay4",
+          "opcode": 948
+        },
+        {
+          "name": "EventPlay64",
+          "opcode": 201
         },
         {
           "name": "EventPlay8",
@@ -89,12 +249,176 @@
           "opcode": 338
         },
         {
+          "name": "Examine",
+          "opcode": 138
+        },
+        {
+          "name": "ExamineFreeCompanyInfo",
+          "opcode": 293
+        },
+        {
+          "name": "ExamineSearchInfo",
+          "opcode": 965
+        },
+        {
+          "name": "FashionReport",
+          "opcode": 513
+        },
+        {
+          "name": "FirstAttack",
+          "opcode": 681
+        },
+        {
+          "name": "FishCaught",
+          "opcode": 565
+        },
+        {
+          "name": "FreeCompanyDialog",
+          "opcode": 892
+        },
+        {
+          "name": "FreeCompanyInfo",
+          "opcode": 693
+        },
+        {
+          "name": "GCAffiliation",
+          "opcode": 425
+        },
+        {
+          "name": "GatheringLog",
+          "opcode": 957
+        },
+        {
+          "name": "HousingWardInfo",
+          "opcode": 196
+        },
+        {
+          "name": "Init",
+          "opcode": 851
+        },
+        {
+          "name": "InitSearchInfo",
+          "opcode": 758
+        },
+        {
           "name": "InitZone",
           "opcode": 202
         },
         {
+          "name": "InventoryActionAck",
+          "opcode": 460
+        },
+        {
+          "name": "InventoryTransaction",
+          "opcode": 573
+        },
+        {
+          "name": "InventoryTransactionFinish",
+          "opcode": 147
+        },
+        {
+          "name": "IslandWorkshopDemandResearch",
+          "opcode": 594
+        },
+        {
+          "name": "IslandWorkshopFavors",
+          "opcode": 318
+        },
+        {
+          "name": "IslandWorkshopGranaryResult",
+          "opcode": 627
+        },
+        {
+          "name": "IslandWorkshopSupplyDemand",
+          "opcode": 664
+        },
+        {
+          "name": "ItemInfo",
+          "opcode": 752
+        },
+        {
+          "name": "ItemMarketBoardInfo",
+          "opcode": 913
+        },
+        {
+          "name": "ItemMarketBoardSummary",
+          "opcode": 152
+        },
+        {
+          "name": "LogMessage",
+          "opcode": 593
+        },
+        {
+          "name": "Logout",
+          "opcode": 527
+        },
+        {
+          "name": "MapUpdate",
+          "opcode": 598
+        },
+        {
+          "name": "MapUpdate128",
+          "opcode": 547
+        },
+        {
+          "name": "MapUpdate16",
+          "opcode": 727
+        },
+        {
+          "name": "MapUpdate32",
+          "opcode": 616
+        },
+        {
+          "name": "MapUpdate4",
+          "opcode": 354
+        },
+        {
+          "name": "MapUpdate64",
+          "opcode": 766
+        },
+        {
+          "name": "MapUpdate8",
+          "opcode": 925
+        },
+        {
+          "name": "MarketBoardItemListing",
+          "opcode": 355
+        },
+        {
+          "name": "MarketBoardItemListingCount",
+          "opcode": 680
+        },
+        {
+          "name": "MarketBoardItemListingHistory",
+          "opcode": 986
+        },
+        {
+          "name": "MarketBoardPurchase",
+          "opcode": 363
+        },
+        {
+          "name": "MarketBoardSale",
+          "opcode": 997
+        },
+        {
+          "name": "MarketBoardSearchResult",
+          "opcode": 349
+        },
+        {
+          "name": "MiniCactpotInit",
+          "opcode": 544
+        },
+        {
+          "name": "ModelEquip",
+          "opcode": 875
+        },
+        {
           "name": "NpcSpawn",
           "opcode": 300
+        },
+        {
+          "name": "NpcYell",
+          "opcode": 185
         },
         {
           "name": "ObjectDespawn",
@@ -105,6 +429,14 @@
           "opcode": 568
         },
         {
+          "name": "PartyFinderList",
+          "opcode": 575
+        },
+        {
+          "name": "PartyMessage",
+          "opcode": 295
+        },
+        {
           "name": "PlaceFieldMarker",
           "opcode": 342
         },
@@ -113,8 +445,108 @@
           "opcode": 827
         },
         {
+          "name": "PlayerAddedToBlacklist",
+          "opcode": 457
+        },
+        {
+          "name": "PlayerBlueMageActions",
+          "opcode": 548
+        },
+        {
+          "name": "PlayerClassInfo",
+          "opcode": 901
+        },
+        {
+          "name": "PlayerRemovedFromBlacklist",
+          "opcode": 897
+        },
+        {
+          "name": "PlayerRetainerInfo",
+          "opcode": 739
+        },
+        {
+          "name": "PlayerSetup",
+          "opcode": 351
+        },
+        {
           "name": "PlayerSpawn",
           "opcode": 209
+        },
+        {
+          "name": "PlayerStateFlags",
+          "opcode": 974
+        },
+        {
+          "name": "PlayerStats",
+          "opcode": 439
+        },
+        {
+          "name": "PlayerTitleList",
+          "opcode": 672
+        },
+        {
+          "name": "Playtime",
+          "opcode": 477
+        },
+        {
+          "name": "PrepareZoning",
+          "opcode": 703
+        },
+        {
+          "name": "RSFData",
+          "opcode": 266
+        },
+        {
+          "name": "RSVData",
+          "opcode": 350
+        },
+        {
+          "name": "ResultDialog",
+          "opcode": 421
+        },
+        {
+          "name": "RetainerInformation",
+          "opcode": 197
+        },
+        {
+          "name": "RetainerSaleHistory",
+          "opcode": 682
+        },
+        {
+          "name": "RetainerState",
+          "opcode": 146
+        },
+        {
+          "name": "RetainerSummary",
+          "opcode": 274
+        },
+        {
+          "name": "ServerNotice",
+          "opcode": 705
+        },
+        {
+          "name": "ServerNoticeShort",
+          "opcode": 757
+        },
+        {
+          "name": "SetOnlineStatus",
+          "opcode": 822
+        },
+        {
+          "name": "SocialList",
+          "opcode": 617
+        },
+        {
+          "name": "SocialMessage",
+          "opcode": 638
+        },
+        {
+          "name": "SocialMessage2",
+          "opcode": 219
+        },
+        {
+          "name": "SocialRequestResponse",
+          "opcode": 252
         },
         {
           "name": "StatusEffectList",
@@ -129,6 +561,10 @@
           "opcode": 157
         },
         {
+          "name": "StatusEffectListEureka",
+          "opcode": 182
+        },
+        {
           "name": "StatusEffectListOccult",
           "opcode": 732
         },
@@ -141,8 +577,80 @@
           "opcode": 902
         },
         {
+          "name": "SubmarineExplorationResult",
+          "opcode": 707
+        },
+        {
+          "name": "SubmarineProgressionStatus",
+          "opcode": 365
+        },
+        {
+          "name": "SubmarineStatusList",
+          "opcode": 336
+        },
+        {
+          "name": "SubmarineTimers",
+          "opcode": 615
+        },
+        {
           "name": "SystemLogMessage",
           "opcode": 738
+        },
+        {
+          "name": "SystemLogMessage16",
+          "opcode": 195
+        },
+        {
+          "name": "SystemLogMessage2",
+          "opcode": 113
+        },
+        {
+          "name": "SystemLogMessage4",
+          "opcode": 706
+        },
+        {
+          "name": "SystemLogMessage8",
+          "opcode": 398
+        },
+        {
+          "name": "UpdateAllianceNormal",
+          "opcode": 745
+        },
+        {
+          "name": "UpdateAllianceNormalMemberPositions",
+          "opcode": 487
+        },
+        {
+          "name": "UpdateAllianceSmall",
+          "opcode": 285
+        },
+        {
+          "name": "UpdateAllianceSmallMemberPositions",
+          "opcode": 634
+        },
+        {
+          "name": "UpdateClassInfo",
+          "opcode": 488
+        },
+        {
+          "name": "UpdateClassInfoBozja",
+          "opcode": 771
+        },
+        {
+          "name": "UpdateClassInfoEureka",
+          "opcode": 534
+        },
+        {
+          "name": "UpdateClassInfoOccult",
+          "opcode": 763
+        },
+        {
+          "name": "UpdateDutyRecastTimes",
+          "opcode": 884
+        },
+        {
+          "name": "UpdateDutyRecastTimes5",
+          "opcode": 386
         },
         {
           "name": "UpdateHate",
@@ -157,8 +665,20 @@
           "opcode": 525
         },
         {
+          "name": "UpdateInventorySlot",
+          "opcode": 919
+        },
+        {
           "name": "UpdatePartyMemberPositions",
           "opcode": 734
+        },
+        {
+          "name": "UpdateRecastTimes",
+          "opcode": 156
+        },
+        {
+          "name": "UpdateSearchInfo",
+          "opcode": 461
         },
         {
           "name": "WeatherChange",
