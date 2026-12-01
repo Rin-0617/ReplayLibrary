@@ -1,0 +1,114 @@
+[
+  {
+    "version": "2026.11.25.0000.0000\uFF08OpcodeFinder\uFF09",
+    "region": "Global",
+    "lists": {
+      "ServerZoneIpcType": [
+        {
+          "name": "ActorCast",
+          "opcode": 804
+        },
+        {
+          "name": "ActorControl",
+          "opcode": 373
+        },
+        {
+          "name": "ActorControlSelf",
+          "opcode": 846
+        },
+        {
+          "name": "ActorControlTarget",
+          "opcode": 639
+        },
+        {
+          "name": "ActorGauge",
+          "opcode": 922
+        },
+        {
+          "name": "ActorMove",
+          "opcode": 962
+        },
+        {
+          "name": "ActorSetPos",
+          "opcode": 939
+        },
+        {
+          "name": "AoeEffect16",
+          "opcode": 700
+        },
+        {
+          "name": "AoeEffect24",
+          "opcode": 120
+        },
+        {
+          "name": "AoeEffect32",
+          "opcode": 105
+        },
+        {
+          "name": "AoeEffect8",
+          "opcode": 872
+        },
+        {
+          "name": "BossSpawn",
+          "opcode": 415
+        },
+        {
+          "name": "Effect",
+          "opcode": 842
+        },
+        {
+          "name": "EffectResult",
+          "opcode": 605
+        },
+        {
+          "name": "EffectResultBasic",
+          "opcode": 294
+        },
+        {
+          "name": "NpcSpawn",
+          "opcode": 300
+        },
+        {
+          "name": "PlaceFieldMarker",
+          "opcode": 342
+        },
+        {
+          "name": "PlaceFieldMarkerPreset",
+          "opcode": 827
+        },
+        {
+          "name": "PlayerSpawn",
+          "opcode": 209
+        },
+        {
+          "name": "StatusEffectList",
+          "opcode": 915
+        },
+        {
+          "name": "StatusEffectListBozja",
+          "opcode": 236
+        },
+        {
+          "name": "StatusEffectListDouble",
+          "opcode": 157
+        },
+        {
+          "name": "StatusEffectListOccult",
+          "opcode": 732
+        },
+        {
+          "name": "StatusEffectListPlayer",
+          "opcode": 625
+        },
+        {
+          "name": "SystemLogMessage",
+          "opcode": 738
+        },
+        {
+          "name": "UpdateHpMpTp",
+          "opcode": 525
+        }
+      ]
+    }
+  }
+]
