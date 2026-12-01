@@ -53,6 +53,10 @@
           "opcode": 415
         },
         {
+          "name": "DespawnCharacter",
+          "opcode": 805
+        },
+        {
           "name": "Effect",
           "opcode": 842
         },
@@ -65,8 +69,40 @@
           "opcode": 294
         },
         {
+          "name": "EventFinish",
+          "opcode": 740
+        },
+        {
+          "name": "EventPlay",
+          "opcode": 348
+        },
+        {
+          "name": "EventPlay16",
+          "opcode": 570
+        },
+        {
+          "name": "EventPlay8",
+          "opcode": 558
+        },
+        {
+          "name": "EventStart",
+          "opcode": 338
+        },
+        {
+          "name": "InitZone",
+          "opcode": 202
+        },
+        {
           "name": "NpcSpawn",
           "opcode": 300
+        },
+        {
+          "name": "ObjectDespawn",
+          "opcode": 129
+        },
+        {
+          "name": "ObjectSpawn",
+          "opcode": 568
         },
         {
           "name": "PlaceFieldMarker",
@@ -101,12 +137,32 @@
           "opcode": 625
         },
         {
+          "name": "StatusEffectListPlayerDouble",
+          "opcode": 902
+        },
+        {
           "name": "SystemLogMessage",
           "opcode": 738
         },
         {
+          "name": "UpdateHate",
+          "opcode": 762
+        },
+        {
+          "name": "UpdateHater",
+          "opcode": 288
+        },
+        {
           "name": "UpdateHpMpTp",
           "opcode": 525
+        },
+        {
+          "name": "UpdatePartyMemberPositions",
+          "opcode": 734
+        },
+        {
+          "name": "WeatherChange",
+          "opcode": 313
         }
       ]
     }
