@@ -1,0 +1,14 @@
+[
+  {
+    "version": "7.57h（補足）",
+    "region": "Global",
+    "lists": {
+      "ServerZoneIpcType": [
+        {
+          "name": "UnknownActorLink",
+          "opcode": 947
+        }
+      ]
+    }
+  }
+]

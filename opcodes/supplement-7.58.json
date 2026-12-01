@@ -1,0 +1,14 @@
+[
+  {
+    "version": "7.58（補足）",
+    "region": "Global",
+    "lists": {
+      "ServerZoneIpcType": [
+        {
+          "name": "UnknownActorLink",
+          "opcode": 987
+        }
+      ]
+    }
+  }
+]

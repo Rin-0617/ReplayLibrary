@@ -5,5 +5,19 @@
     "gameVersion": "2026.11.25.0000.0000",
     "count": 171,
     "updatedAt": "2026-12-01T16:35:58Z"
+  },
+  {
+    "file": "supplement-7.58.json",
+    "label": "7.58（補足）",
+    "supplement": "7.58",
+    "count": 1,
+    "updatedAt": "2026-12-02T00:00:00Z"
+  },
+  {
+    "file": "supplement-7.57h.json",
+    "label": "7.57h（補足）",
+    "supplement": "7.57h",
+    "count": 1,
+    "updatedAt": "2026-12-02T00:00:00Z"
   }
 ]
