@@ -96,6 +96,62 @@ export function readJobs(buf) {
   return jobs;
 }
 
+// 自前の通信番号表（opcodes/、OpcodeFinder でゲーム本体から作ったもの）。
+function loadOwnTables() {
+  const dir = path.join(ROOT, 'opcodes');
+  const indexFile = path.join(dir, 'index.json');
+  if (!fs.existsSync(indexFile)) return [];
+  const tables = [];
+  for (const entry of JSON.parse(fs.readFileSync(indexFile, 'utf8'))) {
+    try {
+      const json = JSON.parse(fs.readFileSync(path.join(dir, entry.file), 'utf8'));
+      const list = json.find((r) => r.region === 'Global')?.lists?.ServerZoneIpcType ?? [];
+      tables.push({ label: entry.label ?? entry.file, opcodes: Object.fromEntries(list.map((x) => [x.name, x.opcode])) });
+    } catch (e) {
+      console.error(`opcode table ${entry.file}: ${e.message}`);
+    }
+  }
+  return tables;
+}
+
+// .dat の中身が、同じ版の自前の表と食い違っていないか。食い違っていれば理由を返す（null なら問題なし）。
+// 間違った表で強制変換したファイルは、通信の番号は今の版のものでも、プレイヤーの出現や移動が正しい番号に入っていない。
+export function checkAgainstOwn(buf, tables) {
+  const DATA_START = 876, HDR = 12;
+  if (buf.length < DATA_START) return null;
+  const end = Math.min(DATA_START + buf.readInt32LE(0x48), buf.length);
+  const sizes = new Map(); // opcode -> Set(payload length)
+  let off = DATA_START;
+  while (off + HDR <= end) {
+    const opcode = buf.readUInt16LE(off);
+    const length = buf.readUInt16LE(off + 2);
+    if (off + HDR + length > end) break;
+    if (opcode < 0xf000) {
+      if (!sizes.has(opcode)) sizes.set(opcode, new Set());
+      sizes.get(opcode).add(length);
+    }
+    off += HDR + length;
+  }
+  const opcodes = [...sizes.keys()];
+  for (const table of tables) {
+    const values = new Set(Object.values(table.opcodes));
+    const share = opcodes.filter((o) => values.has(o)).length / Math.max(1, opcodes.length);
+    if (share < 0.4) continue; // 別の版（違う版なら 0.1 台、同じ版なら 0.5 以上）
+    const expect = { PlayerSpawn: 664, ActorMove: 16 };
+    for (const [name, length] of Object.entries(expect)) {
+      const opcode = table.opcodes[name];
+      if (opcode === undefined) continue;
+      const seen = sizes.get(opcode);
+      if (!seen || seen.size !== 1 || !seen.has(length)) {
+        return `${name}（${table.label} では 0x${opcode.toString(16)}・${length}バイト）が正しく入っていない`;
+      }
+    }
+  }
+  return null;
+}
+
+const ownTables = loadOwnTables();
+
 // --- 新規メッセージを集める（after でページング） ---------------------------
 const fresh = [];
 let after = startCursor;
@@ -125,6 +181,13 @@ for (const msg of fresh) {
     bytes = await download(dat.url);
   } catch (e) {
     console.error(`skip ${meta.id}: ${e.message}`);
+    continue;
+  }
+
+  // 間違った表で強制変換されたものなど、壊れたファイルは取り込まない（変換の見本に使われると被害が広がる）。
+  const problem = checkAgainstOwn(bytes, ownTables);
+  if (problem) {
+    console.error(`skip ${meta.id}: ${problem}`);
     continue;
   }
 
