@@ -1,5 +1,26 @@
 [
   {
+    "id": "8fd2a47a",
+    "content": "絶竜詩戦争",
+    "kind": "変換",
+    "recordedAt": "2026/11/18 21:59",
+    "build": 14363655,
+    "sharer": "1c48f227",
+    "url": "https://github.com/Rin-0617/ReplayLibrary/releases/download/library/8fd2a47a.dat",
+    "size": 9156684,
+    "uploadedAt": "2026-12-02T14:35:28.202Z",
+    "jobs": [
+      35,
+      34,
+      24,
+      38,
+      20,
+      21,
+      28,
+      19
+    ]
+  },
+  {
     "id": "5f076580",
     "content": "絶もうひとつの未来",
     "kind": "変換",
